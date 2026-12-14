@@ -1,0 +1,7 @@
+nltk
+emoji
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
